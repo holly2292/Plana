@@ -1,0 +1,2 @@
+# Plana
+Plan your day
